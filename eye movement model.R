@@ -1,5 +1,5 @@
 # 57001000 Cognitive Modeling in Psychology
-# Sahadsawat Khamsuk 4000595
+# Sahadsawat Khamsuk
 
 # set a working directory
 setwd(...)
